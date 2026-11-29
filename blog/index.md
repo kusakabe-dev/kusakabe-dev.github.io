@@ -18,6 +18,7 @@ title: 勉強用ログ (Blog)
 
 ## 記事一覧
 
+- [2026-11-29: Androidの外部ディスプレイ出力（ミラーリング）整理：DP Alt ModeとDisplayLinkの仕様・対応機種](2026-11-29-android-external-display-mirroring)
 - [2026-10-03: Evals 個人学習メモ（Android/ソフトウェアエンジニア視点でのAI品質評価）](2026-10-03-evals-learning-memo)
 - [2026-08-29: App Store Connect「Appのプライバシー」設定と用語解説（AdMob・Firebase・ATT対応）](2026-08-29-app-store-privacy-nutrition-labels)
 - [2026-08-23: iOS横画面固定アプリでAdMobインタースティシャル広告が黒画面になる原因と対策](2026-08-23-admob-interstitial-ios-landscape-black-screen)
