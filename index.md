@@ -9,7 +9,7 @@ title: Home
 ## 仕事
 
 - Android App Engineer
-  - [詳しい経歴](resume)
+  - [経歴サマリー](career-summary)
 
 ## 個人開発アプリ
 
