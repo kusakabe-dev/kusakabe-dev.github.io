@@ -6,12 +6,14 @@ title: Home
 - HN : 草壁
 - name : Yosuke Fujii
 
-## 仕事
+## プロフィール・略歴
 
-- Android App Engineer
-  - [経歴サマリー](career-summary)
+Web制作や業務システム、ゲーム業界などいくつかの領域を経て、現在はAndroidアプリエンジニアとして働いています。  
+現職では建設現場向けSaaSのAndroidアプリ開発を担当しており、技術リードやチームマネジメントの経験を経て、最近は生成AIを活用した開発フローの改善などにも取り組んでいます。
 
-## 個人開発アプリ
+## 個人開発
+
+**「KusakabeTech」** という名義で、ブラジリアン柔術向けのスコアボードアプリを開発・公開しています。
 
 - [Jiu-Jitsu ScoreBoard（柔術スコアボードアプリ）](jiujitsu-scoreboard/)
 
