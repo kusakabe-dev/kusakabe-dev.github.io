@@ -1,5 +1,7 @@
 ---
 title: 職務経歴書
+noindex: true
+sitemap: false
 ---
 # 職務経歴書
 
